@@ -1,3 +1,44 @@
+# innings-app — Shift Scheduling Web App (Node.js & EJS)
+
+Full-stack shift and appointment scheduling web application built with **Node.js** and **EJS** server-side rendering.
+
+## Overview
+
+Initial Node.js/EJS implementation of the Innings shift-management workflow. For the decoupled Java/Spring and Angular architecture, see the related repositories below.
+
+## Tech Stack
+
+- **Runtime & Backend:** Node.js, JavaScript
+- **Templating:** EJS (Embedded JavaScript), HTML, CSS
+
+## Related Repositories
+
+- **Backend REST API (Java 17 / Spring):** [innings-app-java](https://github.com/OssCrv/innings-app-java)
+- **Frontend Application (Angular / TypeScript):** [innings-app-angular](https://github.com/OssCrv/innings-app-angular)
+
+## Getting Started (Local Setup)
+
+1. **Clone the repository:**
+
+```bash
+git clone [https://github.com/OssCrv/innings-app.git](https://github.com/OssCrv/innings-app.git)
+cd innings-app
+```
+
+2. **Install dependencies and run:**
+
+```bash
+npm install
+npm start
+```
+
+## Author
+
+**Ossman Carvajal** — [LinkedIn](https://linkedin.com/in/carvajalossman) · `carvajalossman@gmail.com`
+
+
+##Español
+
 # Inning App
 
 Aplicación web en Node.js para gestionar turnos ("innings") por dependencia y categoría.
